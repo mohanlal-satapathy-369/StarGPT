@@ -1,0 +1,62 @@
+* {
+    color: #ececec;
+    font-family: Roboto, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.app {
+    background-color: #212121;
+    display: flex;
+}
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #1a1a1a;
+  color: white;
+  gap: 12px;
+}
+
+.auth-container h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.auth-container input {
+  padding: 10px 16px;
+  width: 300px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  font-size: 14px;
+}
+
+.auth-container button {
+  padding: 10px 24px;
+  width: 300px;
+  background: #10a37f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-container span {
+  color: #10a37f;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.error {
+  color: #ff4444;
+  font-size: 13px;
+}
